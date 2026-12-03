@@ -1,0 +1,22 @@
+{
+	"name": "@team581/renovate-config",
+	"private": true,
+	"license": "Apache-2.0",
+	"scripts": {
+		"format": "oxfmt --check",
+		"format:fix": "oxfmt --write",
+		"validate": "renovate-config-validator --strict --no-global default.json automerge-ci.json wpilib.json renovate.json"
+	},
+	"devDependencies": {
+		"oxfmt": "0.81.0",
+		"renovate": "45.11.1"
+	},
+	"devEngines": {
+		"runtime": {
+			"name": "node",
+			"version": "26.x",
+			"onFail": "warn"
+		}
+	},
+	"packageManager": "pnpm@12.25.1"
+}

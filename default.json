@@ -1,0 +1,14 @@
+{
+	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
+	"description": "Default dependency update policy for Team 581 repositories",
+	"extends": ["config:recommended", ":disableRateLimiting", "schedule:daily"],
+	"labels": ["dependencies"],
+	"gitIgnoredAuthors": ["114827586+autofix-ci[bot]@users.noreply.github.com"],
+	"timezone": "America/Los_Angeles",
+	"packageRules": [
+		{
+			"groupName": "error-prone",
+			"matchSourceUrls": ["https://github.com/google/error-prone", "https://github.com/PicnicSupermarket/error-prone-support"]
+		}
+	]
+}

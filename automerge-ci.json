@@ -1,0 +1,12 @@
+{
+	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
+	"description": "Use branch automerge for non-major updates covered by CI",
+	"extends": [":automergeBranch", ":prNotPending"],
+	"packageRules": [
+		{
+			"matchManagers": ["npm", "github-actions", "mise", "asdf"],
+			"matchUpdateTypes": ["minor", "patch", "pin", "pinDigest", "digest"],
+			"automerge": true
+		}
+	]
+}
