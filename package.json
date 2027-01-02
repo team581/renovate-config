@@ -18,5 +18,5 @@
 			"onFail": "warn"
 		}
 	},
-	"packageManager": "pnpm@12.25.1"
+	"packageManager": "pnpm@12.31.0"
 }
