@@ -1,4 +1,11 @@
 {
 	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
-	"extends": ["github>team581/renovate-config"]
+	"extends": ["github>team581/renovate-config", ":automergeBranch", ":prNotPending"],
+	"automerge": true,
+	"packageRules": [
+		{
+			"matchUpdateTypes": ["major"],
+			"automerge": false
+		}
+	]
 }
